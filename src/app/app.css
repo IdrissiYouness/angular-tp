@@ -3,6 +3,7 @@
   min-height: 100vh;
 }
 
+
 .page-grid {
   display: grid;
   grid-template-columns: 1fr 260px;
@@ -13,8 +14,9 @@
     "footer footer";
   gap: 12px;
   min-height: 100vh;
-  padding: 12px;
+  padding: 2px;
   box-sizing: border-box;
+  margin: 0;
 }
 
 app-header { grid-area: header; }
