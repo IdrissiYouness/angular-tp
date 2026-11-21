@@ -1,6 +1,5 @@
-import { Component } from '@angular/core';
-import { DatePipe } from '@angular/common';
-import { UpperCasePipe } from '@angular/common';
+import { Component, computed, signal } from '@angular/core';
+import { DatePipe, UpperCasePipe } from '@angular/common';
 
 @Component({
   imports: [DatePipe,UpperCasePipe],
@@ -10,20 +9,21 @@ import { UpperCasePipe } from '@angular/common';
 })
 export class Task {
   title = 'taskFlow';
-  canDelete = false;
-  rename() {
-    this.title = 'my Tasks';
-    this.canDelete = true;
+  tasks = signal<{ id: number; title: string; dueDate: Date }[]>([
+    {id:1,title:'defaultTodo',dueDate:new Date()}
+  ]);
+  count = computed(() => this.tasks().length);
+
+  addTask() {
+    const id = Date.now();
+    this.tasks.update(tasks => [...tasks, {
+      id,
+      title: `Task ${this.count() + 1}`,
+      dueDate: new Date(),
+    }]);
   }
 
-  deleteTask() {
-    this.title = 'No tasks';
-    this.canDelete = false;
+  clearTasks() {
+    this.tasks.set([]);
   }
-
-
-  tasks = [
-    { id: 0, title: "t1" ,dueDate:"13-11-2026"},
-    { id : 1, title:"t2" ,dueDate:"18-11-2026"}
-  ]
 }

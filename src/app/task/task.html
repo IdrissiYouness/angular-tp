@@ -1,12 +1,13 @@
 <h1>{{title}}</h1>
-<button (click)="rename()">Rename</button>
-<button [disabled]="!canDelete" (click)="deleteTask()">Delete</button>
+<button (click)="addTask()">Add task</button>
+<button [disabled]="count() === 0" (click)="clearTasks()">Clear tasks</button>
+<p>{{ count() }} task(s)</p>
 
 <ul>
-  @if(tasks.length == 0){
+  @if(tasks().length === 0){
     <p> no task yet </p>
   }@else{
-    @for(task of tasks; track task.id){
+    @for(task of tasks(); track task.id){
      <li>{{task.title | uppercase}} - {{task.dueDate | date: 'dd/MM/yyyy'}}</li>
     }
   }
