@@ -6,8 +6,8 @@
 
 .page-grid {
   display: grid;
-  grid-template-columns: 1fr 260px;
-  grid-template-rows: auto 1fr auto;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  grid-template-rows: auto minmax(0, 1fr) auto;
   grid-template-areas:
     "header header"
     "main aside"
@@ -20,14 +20,14 @@
 }
 
 app-header { grid-area: header; }
-.route-content { grid-area: main; }
-app-aside { grid-area: aside; }
+.route-content { grid-area: main; min-width: 0; }
+app-aside { grid-area: aside; min-height: 100%; }
 app-footer { grid-area: footer; }
 
 @media (max-width: 600px) {
   .page-grid {
     grid-template-columns: 1fr;
-    grid-template-rows: auto 1fr auto auto;
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
     grid-template-areas:
       "header"
       "main"

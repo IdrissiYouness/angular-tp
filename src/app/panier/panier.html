@@ -1,0 +1,14 @@
+<main>
+  <h1>Votre panier</h1>
+  @if (panierService.produits().length === 0) {
+    <p class="empty">Votre panier est vide.</p>
+  } @else {
+    <button (click)="panierService.vider()">Vider le panier</button>
+    <ul>
+      @for (product of panierService.produits(); track $index) {
+        <li><span>{{ product.name }} ×{{ product.quantity }}</span><strong>{{ product.price * product.quantity }} €</strong></li>
+      }
+    </ul>
+    <p class="total"><span>Total</span><strong>{{ panierService.total() }} €</strong></p>
+  }
+</main>

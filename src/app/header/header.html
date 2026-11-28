@@ -1,8 +1,7 @@
 <header class="header">
-  <strong>Grid page</strong>
-  <nav aria-label="Main navigation">
-    <a routerLink="/">Home</a>
-    <a routerLink="/example">Example</a>
-    <a routerLink="/tasks">Tasks</a>
+  <a class="brand" routerLink="/catalogue">Shop</a>
+  <nav aria-label="Navigation principale">
+    <a routerLink="/catalogue" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Catalogue</a>
+    <a routerLink="/panier" routerLinkActive="active">Panier</a>
   </nav>
 </header>

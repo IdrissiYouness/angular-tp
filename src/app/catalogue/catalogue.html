@@ -1,0 +1,8 @@
+<h1>Catalogue</h1>
+
+<section class="products">
+  @for (product of products(); track product.id) {
+    <app-product-card [product]="product" (add)="addToPanier($event)" />
+  }
+</section>
+<p class="cart-note">{{ panierService.produits().length }} article(s) dans le panier</p>

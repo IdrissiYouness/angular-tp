@@ -1,11 +1,10 @@
 import { Routes } from '@angular/router';
-import { Main } from './main/main';
-import { Example } from './example/example';
-import { Task } from './task/task';
+import { Catalogue } from './catalogue/catalogue';
+import { Panier } from './panier/panier';
 
 export const routes: Routes = [
-  { path: '', component: Main, pathMatch: 'full' },
-  { path: 'example', component: Example },
-  { path: 'tasks', component: Task },
+  { path: '', redirectTo: 'catalogue', pathMatch: 'full' },
+  { path: 'catalogue', component: Catalogue },
+  { path: 'panier', component: Panier },
   { path: '**', redirectTo: '' },
 ];

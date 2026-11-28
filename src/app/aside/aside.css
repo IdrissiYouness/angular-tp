@@ -1,5 +1,10 @@
 .aside {
-  min-height: 240px;
-  padding: 24px;
-  background: #fef3c7;
+  height: 100%;
+  box-sizing: border-box;
+  background: #fff;
+  border-left: 1px solid #e5e7eb;
+}
+
+@media (max-width: 600px) {
+  .aside { height: 100%; border-left: 0; border-top: 1px solid #e5e7eb; }
 }
