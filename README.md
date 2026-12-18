@@ -1,59 +1,29 @@
-# MyApp
+# Travaux pratiques Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.4.
+Ce dépôt rassemble les travaux réalisés pendant le cours Angular. L’application évolue au fil des séances du samedi, et l’historique Git permet de consulter les commits, leurs auteurs et leurs dates.
 
-## Development server
+## Contenu
 
-To start a local development server, run:
+- Mise en page et navigation avec le routeur Angular
+- Composants, liaison de données, pipes et contrôle de flux
+- Liste de tâches avec les signaux Angular
+- Catalogue de produits et panier avec état partagé par un service
 
-```bash
-ng serve
-```
+## Démarrer le projet
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Prérequis : Node.js et npm.
 
 ```bash
-ng generate component component-name
+npm install
+npm start
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Ouvrir ensuite <http://localhost:4200/>.
+
+## Consulter les commits
 
 ```bash
-ng generate --help
+git log --date=short --pretty=format:"%h %ad %an %s"
 ```
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Chaque commit correspond à une étape du travail et conserve sa date dans l’historique du dépôt.
