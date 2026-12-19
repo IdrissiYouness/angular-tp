@@ -1,0 +1,21 @@
+<section class="user-form">
+  <h2>Contact details</h2>
+  <label>
+    Email
+    <input
+      type="email"
+      placeholder="you@example.com"
+      [ngModel]="email()"
+      (ngModelChange)="email.set($event)"
+    />
+  </label>
+  <label>
+    Name
+    <input
+      type="text"
+      placeholder="Your name"
+      [ngModel]="name()"
+      (ngModelChange)="name.set($event)"
+    />
+  </label>
+</section>
