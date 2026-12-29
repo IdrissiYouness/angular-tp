@@ -1,0 +1,14 @@
+.person-card {
+  border: 1px solid #d9e2ec;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: #fff;
+}
+
+.person-details {
+  color: #52606d;
+}
+
+.person-details p {
+  margin: 0.35rem 0 0;
+}

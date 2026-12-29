@@ -1,0 +1,12 @@
+<section class="people" aria-label="Liste des personnes">
+  <h2>Personnes</h2>
+  <div class="people-grid">
+    @for (person of persons; track person.email) {
+      <app-person>
+        <h3 person-name>Nom : {{ person.name }}</h3>
+        <p>Email : {{ person.email }}</p>
+        <p>Âge : {{ person.age }} ans</p>
+      </app-person>
+    }
+  </div>
+</section>

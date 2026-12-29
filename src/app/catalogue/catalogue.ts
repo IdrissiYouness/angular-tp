@@ -1,25 +1,19 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { ProductCard } from '../product-card/product-card';
-import { PanierService } from '../panier-service';
-
-type Product = { id: number; name: string; price: number };
+import { Panier } from '../services/panier';
+import { Product } from '../product';
+import { PersonList } from '../person-list/person-list';
 
 @Component({
-  imports: [ProductCard],
+  imports: [ProductCard, PersonList],
   selector: 'app-catalogue',
   styleUrl: './catalogue.css',
   templateUrl: './catalogue.html',
 })
 export class Catalogue {
-  panierService = inject(PanierService);
+  panierService = inject(Panier);
 
-  products = signal<Product[]>([
-    { id: 1, name: 'T-shirt', price: 20 },
-    { id: 2, name: 'Mug', price: 10 },
-    { id: 3, name: 'Scarf', price: 40 }
-  ]);
-
-  addToPanier(product: Product) {
+  addToPanier(product: Product): void {
     this.panierService.ajouter(product);
   }
 }

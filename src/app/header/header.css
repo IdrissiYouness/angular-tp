@@ -1,4 +1,6 @@
 .header {
+  box-sizing: border-box;
+  min-height: 53px;
   display: flex;
   align-items: center;
   justify-content: space-between;

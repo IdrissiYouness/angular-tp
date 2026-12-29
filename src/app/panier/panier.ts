@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { PanierService } from '../panier-service';
+import { Panier as PanierService } from '../services/panier';
 
 @Component({
   selector: 'app-panier',

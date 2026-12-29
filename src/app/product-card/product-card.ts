@@ -1,6 +1,5 @@
 import { Component, input, output } from '@angular/core';
-
-type Product = { id: number; name: string; price: number };
+import { Product } from '../product';
 
 @Component({
   selector: 'app-product-card',
